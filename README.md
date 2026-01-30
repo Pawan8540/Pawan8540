@@ -7,7 +7,7 @@ A passionate IOT and software Engineer from India.
 🤝 I'm looking to collaborate on [Topics]  
 👀 I'm looking for help with [Specific Project]  
 📫 All of my projects are available at [Portfolio Link]  
-📧 How to reach me [Your Email]
+📧 How to reach me pawankumar072020@gmail.com
 
 ---
 
